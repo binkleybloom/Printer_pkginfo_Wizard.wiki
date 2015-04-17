@@ -1,0 +1,1 @@
+Below are links to specifics for individual printers. Please include driver version with any specific options listed.
